@@ -38,8 +38,8 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) ([13.5.1](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.1), today) - The PHP Unit Testing framework.
 - [rudderlabs/rudder-php-sdk](https://github.com/rudderlabs/rudder-php-sdk) ([v2.2.4](https://github.com/rudderlabs/rudder-php-sdk/releases/tag/v2.2.4), today) - RudderStack&#39;s PHP SDK for effective server-side event tracking.
-- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) ([13.5.0](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.0), today) - The PHP Unit Testing framework.
 - [kayw-geek/phpstan-type-trace](https://github.com/kayw-geek/phpstan-type-trace) ([v0.3.1](https://github.com/kayw-geek/phpstan-type-trace/releases/tag/v0.3.1), 2 days ago) - See the full type-inference chain of any value in PHPStan, not just a single snapshot.
 - [laravel/framework](https://github.com/laravel/framework) ([v12.75.0](https://github.com/laravel/framework/releases/tag/v12.75.0), 3 days ago) - Laravel is a web application framework with expressive, elegant syntax.
 - [mlocati/docker-php-extension-installer](https://github.com/mlocati/docker-php-extension-installer) ([2.13.4](https://github.com/mlocati/docker-php-extension-installer/releases/tag/2.13.4), 1 week ago) - Easily install PHP extensions in Docker containers
