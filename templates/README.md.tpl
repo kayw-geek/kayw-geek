@@ -1,4 +1,4 @@
-## Hi, I'm Kai Wei (魏凯) 👋
+## Hi, I'm Kai Wei 👋
 
 **kayw-geek** is Kai Wei, a Beijing-based backend engineer at [@RightCapitalHQ](https://github.com/RightCapitalHQ) (a US fintech) who works in PHP and Laravel, and a maintainer of [`symplify/monorepo-builder`](https://github.com/symplify/monorepo-builder).
 
