@@ -63,6 +63,7 @@
 
 #### ⭐ Recent Stars
 
+- [ytdl-org/youtube-dl](https://github.com/ytdl-org/youtube-dl) - Command-line program to download videos from YouTube.com and other video sites (today)
 - [liabru/matter-js](https://github.com/liabru/matter-js) - a 2D rigid body physics engine for the web ▲● ■ (1 week ago)
 - [made-in-common/img-auto-parallax](https://github.com/made-in-common/img-auto-parallax) - An &lt;img&gt; drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device. (2 weeks ago)
 - [Rokoko/rokoko-studio-live-blender](https://github.com/Rokoko/rokoko-studio-live-blender) - Rokoko Studio Live plugin for Blender (2 weeks ago)
@@ -72,7 +73,6 @@
 - [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) - Keep your coding agent up to date with the latest web best practices (1 month ago)
 - [phpstan/tally](https://github.com/phpstan/tally) - PHP benchmarking framework that doesn&#39;t care about wall-clock time or how fast your CPU is. (1 month ago)
 - [phast-sh/phast](https://github.com/phast-sh/phast) - PHP dependencies, at Rust speed (1 month ago)
-- [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) - VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages. (1 month ago)
 
 #### 👯 Check out some of my recent followers
 
