@@ -63,6 +63,7 @@
 
 #### ⭐ Recent Stars
 
+- [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) - Browser automation CLI for AI agents (today)
 - [ytdl-org/youtube-dl](https://github.com/ytdl-org/youtube-dl) - Command-line program to download videos from YouTube.com and other video sites (4 days ago)
 - [liabru/matter-js](https://github.com/liabru/matter-js) - a 2D rigid body physics engine for the web ▲● ■ (2 weeks ago)
 - [made-in-common/img-auto-parallax](https://github.com/made-in-common/img-auto-parallax) - An &lt;img&gt; drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device. (2 weeks ago)
@@ -72,7 +73,6 @@
 - [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) - A feature-rich command-line audio/video downloader (1 month ago)
 - [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) - Keep your coding agent up to date with the latest web best practices (1 month ago)
 - [phpstan/tally](https://github.com/phpstan/tally) - PHP benchmarking framework that doesn&#39;t care about wall-clock time or how fast your CPU is. (1 month ago)
-- [phast-sh/phast](https://github.com/phast-sh/phast) - PHP dependencies, at Rust speed (1 month ago)
 
 #### 👯 Check out some of my recent followers
 
