@@ -38,8 +38,8 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [laravel/framework](https://github.com/laravel/framework) ([v13.48.0](https://github.com/laravel/framework/releases/tag/v13.48.0), 6 days ago) - Laravel is a web application framework with expressive, elegant syntax.
-- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) ([13.5.4](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.4), 6 days ago) - The PHP Unit Testing framework.
+- [laravel/framework](https://github.com/laravel/framework) ([v12.78.0](https://github.com/laravel/framework/releases/tag/v12.78.0), today) - Laravel is a web application framework with expressive, elegant syntax.
+- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) ([13.5.5](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.5), today) - The PHP Unit Testing framework.
 - [composer/composer](https://github.com/composer/composer) ([2.11.4](https://github.com/composer/composer/releases/tag/2.11.4), 1 week ago) - Dependency Manager for PHP
 - [rudderlabs/rudder-php-sdk](https://github.com/rudderlabs/rudder-php-sdk) ([v2.2.4](https://github.com/rudderlabs/rudder-php-sdk/releases/tag/v2.2.4), 2 weeks ago) - RudderStack&#39;s PHP SDK for effective server-side event tracking.
 - [kayw-geek/phpstan-type-trace](https://github.com/kayw-geek/phpstan-type-trace) ([v0.3.1](https://github.com/kayw-geek/phpstan-type-trace/releases/tag/v0.3.1), 2 weeks ago) - See the full type-inference chain of any value in PHPStan, not just a single snapshot.
