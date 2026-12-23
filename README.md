@@ -30,7 +30,7 @@
 
 #### 🪅 Recent contributed Repos
 
-- [kayw-geek/phpstan-type-trace](https://github.com/kayw-geek/phpstan-type-trace) - See the full type-inference chain of any value in PHPStan, not just a single snapshot. (2 weeks ago)
+- [kayw-geek/phpstan-type-trace](https://github.com/kayw-geek/phpstan-type-trace) - See the full type-inference chain of any value in PHPStan, not just a single snapshot. (3 weeks ago)
 - [kayw-geek/yingshicang](https://github.com/kayw-geek/yingshicang) - Personal YingshiCang config (2 months ago)
 - [symplify/monorepo-builder](https://github.com/symplify/monorepo-builder) - Composer tools to maintain a monorepo (4 months ago)
 - [laravel/framework](https://github.com/laravel/framework) - Laravel is a web application framework with expressive, elegant syntax. (6 months ago)
@@ -38,11 +38,11 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [laravel/framework](https://github.com/laravel/framework) ([v12.78.0](https://github.com/laravel/framework/releases/tag/v12.78.0), today) - Laravel is a web application framework with expressive, elegant syntax.
-- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) ([13.5.5](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.5), today) - The PHP Unit Testing framework.
-- [composer/composer](https://github.com/composer/composer) ([2.11.4](https://github.com/composer/composer/releases/tag/2.11.4), 1 week ago) - Dependency Manager for PHP
+- [laravel/framework](https://github.com/laravel/framework) ([v12.78.0](https://github.com/laravel/framework/releases/tag/v12.78.0), 1 day ago) - Laravel is a web application framework with expressive, elegant syntax.
+- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) ([13.5.5](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.5), 1 day ago) - The PHP Unit Testing framework.
+- [composer/composer](https://github.com/composer/composer) ([2.11.4](https://github.com/composer/composer/releases/tag/2.11.4), 2 weeks ago) - Dependency Manager for PHP
 - [rudderlabs/rudder-php-sdk](https://github.com/rudderlabs/rudder-php-sdk) ([v2.2.4](https://github.com/rudderlabs/rudder-php-sdk/releases/tag/v2.2.4), 2 weeks ago) - RudderStack&#39;s PHP SDK for effective server-side event tracking.
-- [kayw-geek/phpstan-type-trace](https://github.com/kayw-geek/phpstan-type-trace) ([v0.3.1](https://github.com/kayw-geek/phpstan-type-trace/releases/tag/v0.3.1), 2 weeks ago) - See the full type-inference chain of any value in PHPStan, not just a single snapshot.
+- [kayw-geek/phpstan-type-trace](https://github.com/kayw-geek/phpstan-type-trace) ([v0.3.1](https://github.com/kayw-geek/phpstan-type-trace/releases/tag/v0.3.1), 3 weeks ago) - See the full type-inference chain of any value in PHPStan, not just a single snapshot.
 - [mlocati/docker-php-extension-installer](https://github.com/mlocati/docker-php-extension-installer) ([2.13.4](https://github.com/mlocati/docker-php-extension-installer/releases/tag/2.13.4), 4 weeks ago) - Easily install PHP extensions in Docker containers
 - [GitLabPHP/Client](https://github.com/GitLabPHP/Client) ([12.1.1](https://github.com/GitLabPHP/Client/releases/tag/12.1.1), 1 month ago) - GitLab API v4 client for PHP
 - [symplify/monorepo-builder](https://github.com/symplify/monorepo-builder) ([12.7.2](https://github.com/symplify/monorepo-builder/releases/tag/12.7.2), 4 months ago) - Composer tools to maintain a monorepo
@@ -63,12 +63,12 @@
 
 #### ⭐ Recent Stars
 
-- [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) - Browser automation CLI for AI agents (1 day ago)
-- [ytdl-org/youtube-dl](https://github.com/ytdl-org/youtube-dl) - Command-line program to download videos from YouTube.com and other video sites (5 days ago)
+- [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) - Browser automation CLI for AI agents (2 days ago)
+- [ytdl-org/youtube-dl](https://github.com/ytdl-org/youtube-dl) - Command-line program to download videos from YouTube.com and other video sites (6 days ago)
 - [liabru/matter-js](https://github.com/liabru/matter-js) - a 2D rigid body physics engine for the web ▲● ■ (2 weeks ago)
 - [made-in-common/img-auto-parallax](https://github.com/made-in-common/img-auto-parallax) - An &lt;img&gt; drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device. (3 weeks ago)
 - [Rokoko/rokoko-studio-live-blender](https://github.com/Rokoko/rokoko-studio-live-blender) - Rokoko Studio Live plugin for Blender (3 weeks ago)
-- [shipfastlabs/pun](https://github.com/shipfastlabs/pun) - The ultrafast unified PHP toolchain (3 weeks ago)
+- [shipfastlabs/pun](https://github.com/shipfastlabs/pun) - The ultrafast unified PHP toolchain (4 weeks ago)
 - [shipmonk-rnd/turbocov](https://github.com/shipmonk-rnd/turbocov) - ⚡ Coverage engine for PHP at near-native speed! 400× less overhead than Xdebug, 30× less than PCOV. ZERO overhead for code you do not measure (like vendor). (4 weeks ago)
 - [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) - A feature-rich command-line audio/video downloader (1 month ago)
 - [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) - Keep your coding agent up to date with the latest web best practices (1 month ago)
