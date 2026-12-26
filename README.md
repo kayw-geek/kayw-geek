@@ -63,6 +63,7 @@
 
 #### ⭐ Recent Stars
 
+- [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus) -  (today)
 - [AnswerDotAI/llms-txt](https://github.com/AnswerDotAI/llms-txt) - The /llms.txt file, helping language models use your website (1 day ago)
 - [Sandflow-ai/sand3d](https://github.com/Sandflow-ai/sand3d) - 3D modeling in Python, built for LLMs. (2 days ago)
 - [RezAIT00/agent-demos](https://github.com/RezAIT00/agent-demos) - Fixed prompts for coding agents, and what different models built from them (2 days ago)
@@ -72,7 +73,6 @@
 - [anthropics/rattle](https://github.com/anthropics/rattle) -  (3 days ago)
 - [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) - Browser automation CLI for AI agents (5 days ago)
 - [ytdl-org/youtube-dl](https://github.com/ytdl-org/youtube-dl) - Command-line program to download videos from YouTube.com and other video sites (1 week ago)
-- [liabru/matter-js](https://github.com/liabru/matter-js) - a 2D rigid body physics engine for the web ▲● ■ (2 weeks ago)
 
 #### 👯 Check out some of my recent followers
 
