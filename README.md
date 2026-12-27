@@ -38,8 +38,8 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) ([13.5.6](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.6), 1 day ago) - The PHP Unit Testing framework.
-- [laravel/framework](https://github.com/laravel/framework) ([v12.78.0](https://github.com/laravel/framework/releases/tag/v12.78.0), 4 days ago) - Laravel is a web application framework with expressive, elegant syntax.
+- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) ([13.5.6](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.6), 2 days ago) - The PHP Unit Testing framework.
+- [laravel/framework](https://github.com/laravel/framework) ([v12.78.0](https://github.com/laravel/framework/releases/tag/v12.78.0), 5 days ago) - Laravel is a web application framework with expressive, elegant syntax.
 - [composer/composer](https://github.com/composer/composer) ([2.11.4](https://github.com/composer/composer/releases/tag/2.11.4), 2 weeks ago) - Dependency Manager for PHP
 - [rudderlabs/rudder-php-sdk](https://github.com/rudderlabs/rudder-php-sdk) ([v2.2.4](https://github.com/rudderlabs/rudder-php-sdk/releases/tag/v2.2.4), 3 weeks ago) - RudderStack&#39;s PHP SDK for effective server-side event tracking.
 - [kayw-geek/phpstan-type-trace](https://github.com/kayw-geek/phpstan-type-trace) ([v0.3.1](https://github.com/kayw-geek/phpstan-type-trace/releases/tag/v0.3.1), 3 weeks ago) - See the full type-inference chain of any value in PHPStan, not just a single snapshot.
@@ -63,15 +63,15 @@
 
 #### ⭐ Recent Stars
 
-- [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus) -  (today)
-- [AnswerDotAI/llms-txt](https://github.com/AnswerDotAI/llms-txt) - The /llms.txt file, helping language models use your website (1 day ago)
-- [Sandflow-ai/sand3d](https://github.com/Sandflow-ai/sand3d) - 3D modeling in Python, built for LLMs. (2 days ago)
-- [RezAIT00/agent-demos](https://github.com/RezAIT00/agent-demos) - Fixed prompts for coding agents, and what different models built from them (2 days ago)
-- [the-shop/mitnc](https://github.com/the-shop/mitnc) - MIT &#43; NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC (2 days ago)
-- [azakhary/humanoit](https://github.com/azakhary/humanoit) - Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation. (3 days ago)
-- [Bndrwe/bob](https://github.com/Bndrwe/bob) - A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies. (3 days ago)
-- [anthropics/rattle](https://github.com/anthropics/rattle) -  (3 days ago)
-- [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) - Browser automation CLI for AI agents (5 days ago)
+- [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus) -  (1 day ago)
+- [AnswerDotAI/llms-txt](https://github.com/AnswerDotAI/llms-txt) - The /llms.txt file, helping language models use your website (2 days ago)
+- [Sandflow-ai/sand3d](https://github.com/Sandflow-ai/sand3d) - 3D modeling in Python, built for LLMs. (3 days ago)
+- [RezAIT00/agent-demos](https://github.com/RezAIT00/agent-demos) - Fixed prompts for coding agents, and what different models built from them (3 days ago)
+- [the-shop/mitnc](https://github.com/the-shop/mitnc) - MIT &#43; NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC (3 days ago)
+- [azakhary/humanoit](https://github.com/azakhary/humanoit) - Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation. (4 days ago)
+- [Bndrwe/bob](https://github.com/Bndrwe/bob) - A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies. (4 days ago)
+- [anthropics/rattle](https://github.com/anthropics/rattle) -  (4 days ago)
+- [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) - Browser automation CLI for AI agents (6 days ago)
 - [ytdl-org/youtube-dl](https://github.com/ytdl-org/youtube-dl) - Command-line program to download videos from YouTube.com and other video sites (1 week ago)
 
 #### 👯 Check out some of my recent followers
