@@ -69,7 +69,7 @@
 - [AnswerDotAI/llms-txt](https://github.com/AnswerDotAI/llms-txt) - The /llms.txt file, helping language models use your website (3 days ago)
 - [Sandflow-ai/sand3d](https://github.com/Sandflow-ai/sand3d) - 3D modeling in Python, built for LLMs. (4 days ago)
 - [RezAIT00/agent-demos](https://github.com/RezAIT00/agent-demos) - Fixed prompts for coding agents, and what different models built from them (4 days ago)
-- [the-shop/mitnc](https://github.com/the-shop/mitnc) - MIT &#43; NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC (4 days ago)
+- [the-shop/mitnc](https://github.com/the-shop/mitnc) - MIT &#43; No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating (4 days ago)
 - [azakhary/humanoit](https://github.com/azakhary/humanoit) - Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation. (5 days ago)
 - [Bndrwe/bob](https://github.com/Bndrwe/bob) - A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies. (5 days ago)
 - [anthropics/rattle](https://github.com/anthropics/rattle) -  (5 days ago)
