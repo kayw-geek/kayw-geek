@@ -33,13 +33,13 @@
 - [kayw-geek/phpstan-type-trace](https://github.com/kayw-geek/phpstan-type-trace) - See the full type-inference chain of any value in PHPStan, not just a single snapshot. (3 weeks ago)
 - [kayw-geek/yingshicang](https://github.com/kayw-geek/yingshicang) - Personal YingshiCang config (2 months ago)
 - [symplify/monorepo-builder](https://github.com/symplify/monorepo-builder) - Composer tools to maintain a monorepo (5 months ago)
-- [laravel/framework](https://github.com/laravel/framework) - Laravel is a web application framework with expressive, elegant syntax. (6 months ago)
+- [laravel/framework](https://github.com/laravel/framework) - Laravel is a web application framework with expressive, elegant syntax. (7 months ago)
 - [kayw-geek/x-spam-cast](https://github.com/kayw-geek/x-spam-cast) - LLM-powered X/Twitter spam filter — full-auto mode, community subscription packs, gist backup, customizable prompt (7 months ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) ([13.5.6](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.6), 3 days ago) - The PHP Unit Testing framework.
-- [laravel/framework](https://github.com/laravel/framework) ([v12.78.0](https://github.com/laravel/framework/releases/tag/v12.78.0), 6 days ago) - Laravel is a web application framework with expressive, elegant syntax.
+- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) ([13.5.6](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.6), 4 days ago) - The PHP Unit Testing framework.
+- [laravel/framework](https://github.com/laravel/framework) ([v12.78.0](https://github.com/laravel/framework/releases/tag/v12.78.0), 1 week ago) - Laravel is a web application framework with expressive, elegant syntax.
 - [composer/composer](https://github.com/composer/composer) ([2.11.4](https://github.com/composer/composer/releases/tag/2.11.4), 2 weeks ago) - Dependency Manager for PHP
 - [rudderlabs/rudder-php-sdk](https://github.com/rudderlabs/rudder-php-sdk) ([v2.2.4](https://github.com/rudderlabs/rudder-php-sdk/releases/tag/v2.2.4), 3 weeks ago) - RudderStack&#39;s PHP SDK for effective server-side event tracking.
 - [kayw-geek/phpstan-type-trace](https://github.com/kayw-geek/phpstan-type-trace) ([v0.3.1](https://github.com/kayw-geek/phpstan-type-trace/releases/tag/v0.3.1), 3 weeks ago) - See the full type-inference chain of any value in PHPStan, not just a single snapshot.
@@ -63,24 +63,24 @@
 
 #### ⭐ Recent Stars
 
-- [anomalyco/blood](https://github.com/anomalyco/blood) - A stupidly fast language for building anything. (today)
-- [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) - A code-first film studio written in Blood (today)
-- [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus) -  (2 days ago)
-- [AnswerDotAI/llms-txt](https://github.com/AnswerDotAI/llms-txt) - The /llms.txt file, helping language models use your website (3 days ago)
-- [Sandflow-ai/sand3d](https://github.com/Sandflow-ai/sand3d) - 3D modeling in Python, built for LLMs. (4 days ago)
-- [RezAIT00/agent-demos](https://github.com/RezAIT00/agent-demos) - Fixed prompts for coding agents, and what different models built from them (4 days ago)
-- [the-shop/mitnc](https://github.com/the-shop/mitnc) - MIT &#43; No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating (4 days ago)
-- [azakhary/humanoit](https://github.com/azakhary/humanoit) - Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation. (5 days ago)
-- [Bndrwe/bob](https://github.com/Bndrwe/bob) - A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies. (5 days ago)
-- [anthropics/rattle](https://github.com/anthropics/rattle) -  (5 days ago)
+- [anomalyco/blood](https://github.com/anomalyco/blood) - A stupidly fast language for building anything. (1 day ago)
+- [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) - A code-first film studio written in Blood (1 day ago)
+- [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus) -  (3 days ago)
+- [AnswerDotAI/llms-txt](https://github.com/AnswerDotAI/llms-txt) - The /llms.txt file, helping language models use your website (4 days ago)
+- [Sandflow-ai/sand3d](https://github.com/Sandflow-ai/sand3d) - 3D modeling in Python, built for LLMs. (5 days ago)
+- [RezAIT00/agent-demos](https://github.com/RezAIT00/agent-demos) - Fixed prompts for coding agents, and what different models built from them (5 days ago)
+- [the-shop/mitnc](https://github.com/the-shop/mitnc) - MIT &#43; No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating (5 days ago)
+- [azakhary/humanoit](https://github.com/azakhary/humanoit) - Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation. (6 days ago)
+- [Bndrwe/bob](https://github.com/Bndrwe/bob) - A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies. (6 days ago)
+- [anthropics/rattle](https://github.com/anthropics/rattle) -  (6 days ago)
 
 #### 👯 Check out some of my recent followers
 
+- [sendpm](https://github.com/sendpm)
 - [a4hmad1](https://github.com/a4hmad1)
 - [standardgalactic](https://github.com/standardgalactic)
 - [Dvurechensky](https://github.com/Dvurechensky)
 - [Nai64](https://github.com/Nai64)
-- [Indigoochoa](https://github.com/Indigoochoa)
 
 
 ---
