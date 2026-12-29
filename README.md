@@ -38,7 +38,7 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) ([13.5.6](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.6), 4 days ago) - The PHP Unit Testing framework.
+- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) ([13.5.7](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.7), today) - The PHP Unit Testing framework.
 - [laravel/framework](https://github.com/laravel/framework) ([v12.78.0](https://github.com/laravel/framework/releases/tag/v12.78.0), 1 week ago) - Laravel is a web application framework with expressive, elegant syntax.
 - [composer/composer](https://github.com/composer/composer) ([2.11.4](https://github.com/composer/composer/releases/tag/2.11.4), 2 weeks ago) - Dependency Manager for PHP
 - [rudderlabs/rudder-php-sdk](https://github.com/rudderlabs/rudder-php-sdk) ([v2.2.4](https://github.com/rudderlabs/rudder-php-sdk/releases/tag/v2.2.4), 3 weeks ago) - RudderStack&#39;s PHP SDK for effective server-side event tracking.
@@ -63,6 +63,8 @@
 
 #### ⭐ Recent Stars
 
+- [ShawTim/gemini-app2api](https://github.com/ShawTim/gemini-app2api) - Zero-dependency Gemini App HTTP/2 gateway (OpenAI, Anthropic /v1/messages, Gemini /v1beta &amp; MCP via npx/Docker) &#43; Claude Code, Codex, Gemini CLI, Antigravity, OpenCode/Magpie, Pi &amp; OpenClaw — Gemini 4 Neon/Carbon/Helium, Search, Nano Banana, Lyria 3.5, Veo &amp; PDF/media. (today)
+- [vercel-labs/lat.md](https://github.com/vercel-labs/lat.md) - Agent Lattice: a knowledge graph for your codebase, written in markdown. (today)
 - [anomalyco/blood](https://github.com/anomalyco/blood) - A stupidly fast language for building anything. (1 day ago)
 - [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) - A code-first film studio written in Blood (1 day ago)
 - [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus) -  (3 days ago)
@@ -71,8 +73,6 @@
 - [RezAIT00/agent-demos](https://github.com/RezAIT00/agent-demos) - Fixed prompts for coding agents, and what different models built from them (5 days ago)
 - [the-shop/mitnc](https://github.com/the-shop/mitnc) - MIT &#43; No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating (5 days ago)
 - [azakhary/humanoit](https://github.com/azakhary/humanoit) - Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation. (6 days ago)
-- [Bndrwe/bob](https://github.com/Bndrwe/bob) - A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies. (6 days ago)
-- [anthropics/rattle](https://github.com/anthropics/rattle) -  (6 days ago)
 
 #### 👯 Check out some of my recent followers
 
