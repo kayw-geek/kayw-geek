@@ -63,6 +63,7 @@
 
 #### ⭐ Recent Stars
 
+- [makehumancommunity/makehuman2](https://github.com/makehumancommunity/makehuman2) - MakeHuman 2 should replace MakeHuman 1 in the future. The status is alpha3 now. (today)
 - [ShawTim/gemini-app2api](https://github.com/ShawTim/gemini-app2api) - Zero-dependency Gemini App HTTP/2 gateway (OpenAI, Anthropic /v1/messages, Gemini /v1beta &amp; MCP via npx/Docker) &#43; Claude Code, Codex, Gemini CLI, Antigravity, OpenCode/Magpie, Pi &amp; OpenClaw — Gemini 4 Neon/Carbon/Helium, Search, Nano Banana, Lyria 3.5, Veo &amp; PDF/media. (today)
 - [vercel-labs/lat.md](https://github.com/vercel-labs/lat.md) - Agent Lattice: a knowledge graph for your codebase, written in markdown. (today)
 - [anomalyco/blood](https://github.com/anomalyco/blood) - A stupidly fast language for building anything. (1 day ago)
@@ -72,7 +73,6 @@
 - [Sandflow-ai/sand3d](https://github.com/Sandflow-ai/sand3d) - 3D modeling in Python, built for LLMs. (5 days ago)
 - [RezAIT00/agent-demos](https://github.com/RezAIT00/agent-demos) - Fixed prompts for coding agents, and what different models built from them (5 days ago)
 - [the-shop/mitnc](https://github.com/the-shop/mitnc) - MIT &#43; No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating (5 days ago)
-- [azakhary/humanoit](https://github.com/azakhary/humanoit) - Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation. (6 days ago)
 
 #### 👯 Check out some of my recent followers
 
