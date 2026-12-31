@@ -61,6 +61,7 @@
 
 #### ⭐ Recent Stars
 
+- [lightpanda-io/browser](https://github.com/lightpanda-io/browser) - Lightpanda: the headless browser designed for AI and automation (today)
 - [nanocle/Charakuru](https://github.com/nanocle/Charakuru) -  (1 day ago)
 - [makehumancommunity/makehuman2](https://github.com/makehumancommunity/makehuman2) - MakeHuman 2 should replace MakeHuman 1 in the future. The status is alpha3 now. (2 days ago)
 - [ShawTim/gemini-app2api](https://github.com/ShawTim/gemini-app2api) - Zero-dependency Gemini App HTTP/2 gateway (OpenAI, Anthropic /v1/messages, Gemini /v1beta &amp; MCP via npx/Docker) &#43; Claude Code, Codex, Gemini CLI, Antigravity, OpenCode/Magpie, Pi &amp; OpenClaw — Gemini 4 Neon/Carbon/Helium, Search, Nano Banana, Lyria 3.5, Veo &amp; PDF/media. (2 days ago)
@@ -70,7 +71,6 @@
 - [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus) -  (5 days ago)
 - [AnswerDotAI/llms-txt](https://github.com/AnswerDotAI/llms-txt) - The /llms.txt file, helping language models use your website (6 days ago)
 - [Sandflow-ai/sand3d](https://github.com/Sandflow-ai/sand3d) - 3D modeling in Python, built for LLMs. (1 week ago)
-- [RezAIT00/agent-demos](https://github.com/RezAIT00/agent-demos) - Fixed prompts for coding agents, and what different models built from them (1 week ago)
 
 #### 👯 Check out some of my recent followers
 
