@@ -30,7 +30,7 @@
 
 #### 🪅 Recent contributed Repos
 
-- [kayw-geek/phpstan-type-trace](https://github.com/kayw-geek/phpstan-type-trace) - See the full type-inference chain of any value in PHPStan, not just a single snapshot. (4 weeks ago)
+- [kayw-geek/phpstan-type-trace](https://github.com/kayw-geek/phpstan-type-trace) - See the full type-inference chain of any value in PHPStan, not just a single snapshot. (1 month ago)
 - [kayw-geek/yingshicang](https://github.com/kayw-geek/yingshicang) - Personal YingshiCang config (2 months ago)
 - [symplify/monorepo-builder](https://github.com/symplify/monorepo-builder) - Composer tools to maintain a monorepo (5 months ago)
 - [laravel/framework](https://github.com/laravel/framework) - Laravel is a web application framework with expressive, elegant syntax. (7 months ago)
@@ -38,11 +38,11 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [laravel/framework](https://github.com/laravel/framework) ([v13.50.0](https://github.com/laravel/framework/releases/tag/v13.50.0), 2 days ago) - Laravel is a web application framework with expressive, elegant syntax.
-- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) ([13.5.7](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.7), 2 days ago) - The PHP Unit Testing framework.
+- [laravel/framework](https://github.com/laravel/framework) ([v13.50.0](https://github.com/laravel/framework/releases/tag/v13.50.0), 3 days ago) - Laravel is a web application framework with expressive, elegant syntax.
+- [sebastianbergmann/phpunit](https://github.com/sebastianbergmann/phpunit) ([13.5.7](https://github.com/sebastianbergmann/phpunit/releases/tag/13.5.7), 3 days ago) - The PHP Unit Testing framework.
 - [composer/composer](https://github.com/composer/composer) ([2.11.4](https://github.com/composer/composer/releases/tag/2.11.4), 3 weeks ago) - Dependency Manager for PHP
-- [rudderlabs/rudder-php-sdk](https://github.com/rudderlabs/rudder-php-sdk) ([v2.2.4](https://github.com/rudderlabs/rudder-php-sdk/releases/tag/v2.2.4), 3 weeks ago) - RudderStack&#39;s PHP SDK for effective server-side event tracking.
-- [kayw-geek/phpstan-type-trace](https://github.com/kayw-geek/phpstan-type-trace) ([v0.3.1](https://github.com/kayw-geek/phpstan-type-trace/releases/tag/v0.3.1), 4 weeks ago) - See the full type-inference chain of any value in PHPStan, not just a single snapshot.
+- [rudderlabs/rudder-php-sdk](https://github.com/rudderlabs/rudder-php-sdk) ([v2.2.4](https://github.com/rudderlabs/rudder-php-sdk/releases/tag/v2.2.4), 4 weeks ago) - RudderStack&#39;s PHP SDK for effective server-side event tracking.
+- [kayw-geek/phpstan-type-trace](https://github.com/kayw-geek/phpstan-type-trace) ([v0.3.1](https://github.com/kayw-geek/phpstan-type-trace/releases/tag/v0.3.1), 1 month ago) - See the full type-inference chain of any value in PHPStan, not just a single snapshot.
 - [mlocati/docker-php-extension-installer](https://github.com/mlocati/docker-php-extension-installer) ([2.13.4](https://github.com/mlocati/docker-php-extension-installer/releases/tag/2.13.4), 1 month ago) - Easily install PHP extensions in Docker containers
 - [GitLabPHP/Client](https://github.com/GitLabPHP/Client) ([12.1.1](https://github.com/GitLabPHP/Client/releases/tag/12.1.1), 1 month ago) - GitLab API v4 client for PHP
 - [symplify/monorepo-builder](https://github.com/symplify/monorepo-builder) ([12.7.2](https://github.com/symplify/monorepo-builder/releases/tag/12.7.2), 5 months ago) - Composer tools to maintain a monorepo
@@ -61,15 +61,15 @@
 
 #### ⭐ Recent Stars
 
-- [lightpanda-io/browser](https://github.com/lightpanda-io/browser) - Lightpanda: the headless browser designed for AI and automation (today)
-- [nanocle/Charakuru](https://github.com/nanocle/Charakuru) -  (1 day ago)
-- [makehumancommunity/makehuman2](https://github.com/makehumancommunity/makehuman2) - MakeHuman 2 should replace MakeHuman 1 in the future. The status is alpha3 now. (2 days ago)
-- [ShawTim/gemini-app2api](https://github.com/ShawTim/gemini-app2api) - Zero-dependency Gemini App HTTP/2 gateway (OpenAI, Anthropic /v1/messages, Gemini /v1beta &amp; MCP via npx/Docker) &#43; Claude Code, Codex, Gemini CLI, Antigravity, OpenCode/Magpie, Pi &amp; OpenClaw — Gemini 4 Neon/Carbon/Helium, Search, Nano Banana, Lyria 3.5, Veo &amp; PDF/media. (2 days ago)
-- [vercel-labs/lat.md](https://github.com/vercel-labs/lat.md) - Agent Lattice: a knowledge graph for your codebase, written in markdown. (2 days ago)
-- [anomalyco/blood](https://github.com/anomalyco/blood) - A stupidly fast language for building anything. (3 days ago)
-- [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) - A code-first film studio written in Blood (3 days ago)
-- [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus) -  (5 days ago)
-- [AnswerDotAI/llms-txt](https://github.com/AnswerDotAI/llms-txt) - The /llms.txt file, helping language models use your website (6 days ago)
+- [lightpanda-io/browser](https://github.com/lightpanda-io/browser) - Lightpanda: the headless browser designed for AI and automation (1 day ago)
+- [nanocle/Charakuru](https://github.com/nanocle/Charakuru) -  (2 days ago)
+- [makehumancommunity/makehuman2](https://github.com/makehumancommunity/makehuman2) - MakeHuman 2 should replace MakeHuman 1 in the future. The status is alpha3 now. (3 days ago)
+- [ShawTim/gemini-app2api](https://github.com/ShawTim/gemini-app2api) - Zero-dependency Gemini App HTTP/2 gateway (OpenAI, Anthropic /v1/messages, Gemini /v1beta &amp; MCP via npx/Docker) &#43; Claude Code, Codex, Gemini CLI, Antigravity, OpenCode/Magpie, Pi &amp; OpenClaw — Gemini 4 Neon/Carbon/Helium, Search, Nano Banana, Lyria 3.5, Veo &amp; PDF/media. (3 days ago)
+- [vercel-labs/lat.md](https://github.com/vercel-labs/lat.md) - Agent Lattice: a knowledge graph for your codebase, written in markdown. (3 days ago)
+- [anomalyco/blood](https://github.com/anomalyco/blood) - A stupidly fast language for building anything. (4 days ago)
+- [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) - A code-first film studio written in Blood (4 days ago)
+- [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus) -  (6 days ago)
+- [AnswerDotAI/llms-txt](https://github.com/AnswerDotAI/llms-txt) - The /llms.txt file, helping language models use your website (1 week ago)
 - [Sandflow-ai/sand3d](https://github.com/Sandflow-ai/sand3d) - 3D modeling in Python, built for LLMs. (1 week ago)
 
 #### 👯 Check out some of my recent followers
